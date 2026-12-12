@@ -1,0 +1,8 @@
+# Copy to android/key.properties (git-ignored) and fill in. Never commit the real file or the .jks.
+# Create the upload keystore once:
+#   keytool -genkey -v -keystore ~/yastik6-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=your-store-password
+keyPassword=your-key-password
+keyAlias=upload
+# Absolute path, or relative to android/app/
+storeFile=/home/you/yastik6-upload.jks
