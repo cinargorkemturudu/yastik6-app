@@ -1,5 +1,5 @@
 name: yastik_alti
-description: "A new Flutter project."
+description: "Yastık6: privacy-first, local-first portfolio tracker for gold, currencies, stocks and crypto."
 
 publish_to: 'none' 
 
@@ -54,5 +54,7 @@ flutter:
   
   assets:
     - assets/asset_1.svg
+    # Bundled fonts: google_fonts loads these instead of downloading from Google at runtime.
+    - assets/google_fonts/
 
 

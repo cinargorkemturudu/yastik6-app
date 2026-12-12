@@ -1,11 +1,11 @@
 {
-    "name": "yastik_alti",
-    "short_name": "yastik_alti",
+    "name": "Yastık6",
+    "short_name": "Yastık6",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Privacy-first, local-first portfolio tracker.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -1,11 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
 
+    <!-- allowBackup="false": Android Auto Backup must not copy the unencrypted portfolio
+         database to the cloud. The only cloud copy is the app's own passphrase-encrypted backup. -->
     <application
             android:label="Yastık6"
             android:name="${applicationName}"
             android:icon="@mipmap/ic_launcher"
-            android:usesCleartextTraffic="true">
+            android:allowBackup="false">
 
         <activity
                 android:name=".MainActivity"
